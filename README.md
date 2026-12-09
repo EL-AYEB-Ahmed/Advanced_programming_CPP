@@ -7,3 +7,8 @@ C++ requires a precise understanding of what happens behind the language, especi
 I then apply these concepts in practice through different labworks, progressively developing my understanding of C++ Object Oriented programming.
 
 The other folders contain applications developed with c++, to apply what I learned in the self-studies other advanced notions (shared pointers / lambda functions / inheritance / templates / system programming)
+
+I did not use any ai agents to develop my code (only to style my README.md files), and I succeeded to gain an A+ in the advanced C++ final exam at my school (CentraleSupélec) 
+## Transcript
+
+![Transcript of records](images/transcript.png)
