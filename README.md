@@ -8,7 +8,7 @@ I then apply these concepts in practice through different labworks, progressivel
 
 The other folders contain applications developed with c++, to apply what I learned in the self-studies other advanced notions (shared pointers / lambda functions / inheritance / templates / system programming)
 
-I did not use any ai agents to develop my code (only to style my README.md files), and I succeeded to get the highest grade in the advanced C++ final closed-book exam at my school (CentraleSupélec) 
+I did not use any ai agents to develop my code (only to style my README.md files), and I succeeded to get the highest grade in the advanced C++ final closed-book exam at my school 
 ## Transcript
 
 ![Transcript of records](images/transcript.png)
